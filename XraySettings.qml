@@ -11,6 +11,7 @@ import qs.Modals.FileBrowser
 import qs.Services
 import qs.Modules.Plugins
 import qs.Widgets
+import qs.DCommon.Widgets
 
 PluginSettings {
     id: root
@@ -78,12 +79,12 @@ PluginSettings {
         Row {
             spacing: Theme.spacingS
 
-            DankButton {
+            DButton {
                 text: I18n.trFor("xrayWallpaper", "Choose image")
                 onClicked: imageBrowser.open()
             }
 
-            DankButton {
+            DButton {
                 text: I18n.trFor("xrayWallpaper", "Remove")
                 enabled: root.cfg("image", "") !== ""
                 opacity: enabled ? 1 : 0.5
