@@ -24,7 +24,7 @@ A imagem é mapeada como o papel de parede do DMS, então esticar, ajustar e cor
 
 ## Requisitos
 
-DankMaterialShell 1.6.1 ou mais recente. Eu uso no niri. Com um niri normal tudo funciona, menos "Seguir por trás das janelas", que precisa de um niri com o patch; veja a seção "Seguir por trás das janelas" mais abaixo.
+DankMaterialShell 2.0.0 ou mais recente. Eu uso no niri. Com um niri normal tudo funciona, menos "Seguir por trás das janelas", que precisa de um niri com o patch; veja a seção "Seguir por trás das janelas" mais abaixo.
 
 No niri, as superfícies de fundo se movem com os espaços de trabalho, a não ser que fiquem no backdrop. Adicione isto à sua configuração do niri, senão a imagem desaparece quando você muda de espaço de trabalho:
 

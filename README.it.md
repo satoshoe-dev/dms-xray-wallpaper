@@ -24,7 +24,7 @@ L'immagine viene mappata come lo sfondo DMS, quindi stiramento, adattamento e ta
 
 ## Requisiti
 
-DankMaterialShell 1.6.1 o più recente. Io lo uso su niri. Con un niri normale funziona tutto tranne "Seguire dietro le finestre", che richiede un niri con la patch; vedi la sezione "Seguire dietro le finestre" più sotto.
+DankMaterialShell 2.0.0 o più recente. Io lo uso su niri. Con un niri normale funziona tutto tranne "Seguire dietro le finestre", che richiede un niri con la patch; vedi la sezione "Seguire dietro le finestre" più sotto.
 
 Su niri le superfici di sfondo si spostano con gli spazi di lavoro, a meno che non stiano nel backdrop. Aggiungi questo alla tua configurazione di niri, altrimenti l'immagine scorre via quando cambi spazio di lavoro:
 

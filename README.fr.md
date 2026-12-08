@@ -24,7 +24,7 @@ L’image est placée comme le fond d’écran DMS, l’étirement, l’ajusteme
 
 ## Prérequis
 
-DankMaterialShell 1.6.1 ou plus récent. Je l’utilise sous niri. Avec un niri normal, tout fonctionne sauf « Suivre derrière les fenêtres », qui demande un niri patché ; voir la section « Suivre derrière les fenêtres » plus bas.
+DankMaterialShell 2.0.0 ou plus récent. Je l’utilise sous niri. Avec un niri normal, tout fonctionne sauf « Suivre derrière les fenêtres », qui demande un niri patché ; voir la section « Suivre derrière les fenêtres » plus bas.
 
 Sous niri, les surfaces d’arrière-plan se déplacent avec les espaces de travail tant qu’elles ne sont pas dans le backdrop. Ajoutez ceci à votre configuration niri, sinon l’image défile avec vous quand vous changez d’espace de travail :
 

@@ -24,7 +24,7 @@ La imagen se mapea igual que el fondo de DMS, así que estirar, ajustar y recort
 
 ## Requisitos
 
-DankMaterialShell 1.6.1 o más reciente. Yo lo uso en niri. Con un niri normal funciona todo menos «Seguir detrás de las ventanas», que necesita un niri parcheado; lo explica la sección «Seguir detrás de las ventanas» más abajo.
+DankMaterialShell 2.0.0 o más reciente. Yo lo uso en niri. Con un niri normal funciona todo menos «Seguir detrás de las ventanas», que necesita un niri parcheado; lo explica la sección «Seguir detrás de las ventanas» más abajo.
 
 En niri, las superficies de fondo se mueven con los espacios de trabajo si no están en el backdrop. Añade esto a tu configuración de niri; si no, la imagen se desplaza cuando cambias de espacio de trabajo:
 

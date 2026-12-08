@@ -24,7 +24,7 @@ Das Bild wird abgebildet wie das DMS-Wallpaper, Strecken, Einpassen und Beschnei
 
 ## Voraussetzungen
 
-DankMaterialShell 1.6.1 oder neuer. Ich nutze es unter niri. Mit einem normalen niri funktioniert alles außer „Hinter den Fenstern folgen“; dafür braucht es ein gepatchtes niri, siehe den Abschnitt „Hinter den Fenstern folgen“ weiter unten.
+DankMaterialShell 2.0.0 oder neuer. Ich nutze es unter niri. Mit einem normalen niri funktioniert alles außer „Hinter den Fenstern folgen“; dafür braucht es ein gepatchtes niri, siehe den Abschnitt „Hinter den Fenstern folgen“ weiter unten.
 
 Unter niri wandern Hintergrundflächen mit den Arbeitsflächen mit, solange sie nicht im Backdrop liegen. Trag das in deine niri-Konfiguration ein, sonst scrollt das Bild weg, wenn du die Arbeitsfläche wechselst:
 
